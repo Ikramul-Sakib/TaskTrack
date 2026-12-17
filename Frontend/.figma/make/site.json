@@ -1,0 +1,10 @@
+{
+  "description": "A simple personal task manager for tracking assignments, reports, and other submissions by due date and status, with quick add, edit, and delete controls.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
